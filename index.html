@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dermacare AI | Expert System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <div class="student-badge">
+            <span>🎓 KELOMPOK 3 | PTI 3-B</span>
+        </div>
+
+        <div class="container">
+            <header>
+                <div class="logo-area">✨ Dermacare AI</div>
+                <h1>Analisis Kulit Wajah</h1>
+                <p>Pilih satu atau lebih kondisi kulit yang Anda rasakan saat ini untuk memulai diagnosa.</p>
+            </header>
+
+            <main>
+                <div id="gejala-selection">
+                    <div class="gejala-grid" id="gejala-container">
+                        <div class="category-title">Minyak & Pori</div>
+                        <label class="chip"><input type="checkbox" value="k2"><span>Kulit Berminyak</span></label>
+                        <label class="chip"><input type="checkbox" value="k9"><span>Pori-pori Besar</span></label>
+                        <label class="chip"><input type="checkbox" value="k12"><span>Kulit Kering</span></label>
+                        <label class="chip"><input type="checkbox" value="k17"><span>Kulit Kombinasi</span></label>
+                        <label class="chip"><input type="checkbox" value="k29"><span>Dehidrasi & Berminyak</span></label>
+
+                        <div class="category-title">Jerawat (Acne)</div>
+                        <label class="chip"><input type="checkbox" value="k4"><span>Benjolan Meradang</span></label>
+                        <label class="chip"><input type="checkbox" value="k6"><span>Jerawat Batu</span></label>
+                        <label class="chip"><input type="checkbox" value="k13"><span>Jerawat Nanah</span></label>
+                        <label class="chip"><input type="checkbox" value="k14"><span>Komedo</span></label>
+                        <label class="chip"><input type="checkbox" value="k25"><span>Bruntusan</span></label>
+                        <label class="chip"><input type="checkbox" value="k27"><span>Jerawat Hormonal</span></label>
+                        <label class="chip"><input type="checkbox" value="k30"><span>Maskne</span></label>
+
+                        <div class="category-title">Pigmentasi & Tekstur</div>
+                        <label class="chip"><input type="checkbox" value="k3"><span>Hiperpigmentasi</span></label>
+                        <label class="chip"><input type="checkbox" value="k8"><span>Melasma</span></label>
+                        <label class="chip"><input type="checkbox" value="k15"><span>Warna Tidak Rata</span></label>
+                        <label class="chip"><input type="checkbox" value="k23"><span>Bekas Jerawat Hitam</span></label>
+                        <label class="chip"><input type="checkbox" value="k24"><span>Bekas Jerawat Merah</span></label>
+                        <label class="chip"><input type="checkbox" value="k22"><span>Tekstur Kasar</span></label>
+
+                        <div class="category-title">Penuaan & Sensitivitas</div>
+                        <label class="chip"><input type="checkbox" value="k1"><span>Garis Halus</span></label>
+                        <label class="chip"><input type="checkbox" value="k5"><span>Kurang Elastis</span></label>
+                        <label class="chip"><input type="checkbox" value="k19"><span>Kulit Perih/Panas</span></label>
+                        <label class="chip"><input type="checkbox" value="k20"><span>Sering Gatal</span></label>
+                        <label class="chip"><input type="checkbox" value="k21"><span>Kemerahan (Rosacea)</span></label>
+                        <label class="chip"><input type="checkbox" value="k28"><span>Kulit Mengelupas</span></label>
+                    </div>
+
+                    <button id="btn-diagnosa" class="btn-primary">Mulai Analisis Cerdas</button>
+                </div>
+
+                <div id="loading" class="loading-spinner hidden">
+                    <div class="spinner"></div>
+                    <p>AI sedang menganalisis pola gejala...</p>
+                </div>
+
+                <div id="result-section" class="result-card hidden">
+                    <div class="result-header">
+                        <h3>Hasil Diagnosa Utama</h3>
+                        <span class="confidence">Akurasi: 98%</span>
+                    </div>
+                    <div class="result-body">
+                        <h2 id="hasil-penyakit">-</h2>
+                        <div class="recommendation-box">
+                            <h4>Kandungan Skincare yang Disarankan:</h4>
+                            <p id="hasil-solusi">-</p>
+                        </div>
+                    </div>
+                    <button id="btn-reset" class="btn-secondary">Ulangi Diagnosa</button>
+                </div>
+            </main>
+        </div>
+    </div>
+    <div id="disclaimer-modal" class="modal-overlay">
+    <div class="modal-content">
+        <h3>⚠️ Disclaimer Kesehatan</h3>
+        <p>
+            Hasil analisis ini dihasilkan oleh sistem pakar untuk tujuan edukasi dan informasi awal saja. 
+            <strong>Sistem ini bukan pengganti diagnosa medis profesional.</strong> 
+            Jika masalah kulit berlanjut atau meradang, harap segera konsultasikan dengan dokter spesialis kulit (Dermatologis).
+        </p>
+        <button id="close-disclaimer" class="btn-primary">Saya Mengerti</button>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
